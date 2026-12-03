@@ -1,7 +1,7 @@
 <?php
 // index.php
 
-echo "<h3>Años bisiestos entre el 200 y el 2100:</h3>";
+echo "<h3>Años bisiestos entre el 2000 y el 2100:</h3>";
 echo "<ul>";
 
 for ($year = 2000; $year <= 2100; $year++) {
