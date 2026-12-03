@@ -29,7 +29,7 @@
         }
 
         if ($numero < 0) {
-            echo "<p style='color:red;'>Por favor, ingresa un número no negativo.</p>";
+            echo "<p>NO DEFINIDO.</p>";
         } else {
             $res = calcularFactorial($numero);
             echo "<h3>Resultado:</h3>";
