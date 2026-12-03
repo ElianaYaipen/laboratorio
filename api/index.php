@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Factorial en PHP</title>
+    <title> Factorial</title>
 </head>
 <body>
-    <h2>Calcular el Factorial de un Número</h2>
+    <h2>Calcular el Factorial de un NúmeroN</h2>
     
     <!-- Formulario para ingresar el número -->
     <form method="POST" action="">
