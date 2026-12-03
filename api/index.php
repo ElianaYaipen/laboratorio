@@ -10,7 +10,7 @@
     
     <!-- Formulario para ingresar el número -->
     <form method="POST" action="">
-        <label for="numero">Ingresa un número entero (0 o mayor):</label>
+        <label for="numero">Ingresa un número entero:</label>
         <input type="number" id="numero" name="numero" min="0" required>
         <button type="submit">Calcular</button>
     </form>
